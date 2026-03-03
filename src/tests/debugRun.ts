@@ -37,7 +37,7 @@ let step = 0;
 while (!executor.getState().halted && step < 15) {
   const s = executor.getState();
   const enc = memory.read32(s.PC) >>> 0;
-  const ret = executor.step();
+  executor.step();
   const s2 = executor.getState();
   console.log(`Step ${step}: PC=0x${s.PC.toString(16)} enc=0x${enc.toString(16)} -> PC=0x${s2.PC.toString(16)} X0=0x${s2.X[0].toString(16)} halted=${s2.halted}`);
   step++;
