@@ -67,6 +67,3 @@ src/
 └── App.tsx
 ```
 
-## License
-
-MIT
